@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background-image: url(bd\ image\ 2.jpeg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    width: 100vw;
+    height: 100vh;
+
+}
+
+.loginPage{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    gap: 10px;
+    align-items: center;   
+    align-content:center;
+    border: 1px;
+    border-radius: 10px;
+    background-color: rgba(240, 248, 255, 0.315);
+    width: 50%;
+    height: 70%;
+}
+
+.password{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    /* gap:100px; */
+}
+
+.loginDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.button{
+    /* width: 50px;
+    height: 25px;
+    background-color:rgba(33, 156, 43, 0.315); */
+    cursor: pointer;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    background: linear-gradient( rgb(218, 85, 107),rgb(163, 163, 48));
+}
+
+h1{
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input[ type="text"],input[type="password"]{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+input[type="checkbox"]{
+    cursor: pointer;
+}
+
+p{
+    cursor: pointer;
+    text-decoration: underline;
+}
+/* very small screens */
+@media screen AND(max-width: 319px) 
+{
+
+
+    
+}
+
+/* small screens */
+@media screen and (min-width: 320px) and (max-width:480px) {
+    .container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+} 
+.loginPage {
+    gap: 10px;
+    width: 90%;
+    height: 79%;
+}
+
+h1 {
+    font-size: 37px;
+    font-style: italic;
+   
+}
+.loginDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 70%;
+    border-radius: 10px;
+    font-size: 12px;
+}
+.password {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+    gap: 10px;
+}
+
+    
+}
+/* medium screens */
+@media screen and (min-width : 481px) and (max-width : 768px) {
+    .container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+} 
+.loginPage {
+    gap: 10px;
+    width: 80%;
+    height: 70%;
+}
+
+h1 {
+    font-size: 50px;
+    font-style: italic;
+   
+}
+.loginDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 70%;
+    border-radius: 10px;
+    font-size: 16px;
+}
+.password {
+    width: 70%;
+    display: flex;
+    justify-content:space-between;
+   
+}
+
+    
+}
+/* larg screens */
+@media screen and (min-width : 769px) and (max-width : 1024px) {
+     .container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+} 
+.loginPage {
+    gap: 16px;
+    width: 50%;
+    height: 70%;
+}
+
+h1 {
+    font-size: 55px;
+    font-style: italic;
+   
+}
+.loginDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 75%;
+    border-radius: 10px;
+    font-size: 16px;
+}
+.password {
+    width: 75%;
+    display: flex;
+    justify-content:space-between;
+   
+}
+
+    
+}
+
+@media screen and (min-width : 1025px) and (max-width : 1440px) {
+    .container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+} 
+.loginPage {
+    gap: 16px;
+    width: 60%;
+    height: 75%;
+}
+
+h1 {
+    font-size: 65px;
+    font-style: italic;
+   
+}
+.loginDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 85%;
+    border-radius: 10px;
+    font-size: 22px;
+}
+.password {
+    width: 85%;
+    display: flex;
+    justify-content:space-between;
+   
+}
+    
+}
